@@ -1,7 +1,8 @@
 
 Commandtrein supports the following actions:
 
-#### Display timetable / liveboard for a station
+## Timetable
+Displays timetable / liveboard for a given station
 
 ```bash
 commandtrein <station> # shows timetable for station
@@ -11,7 +12,10 @@ commandtrein <station> # shows timetable for station
 ```bash
 commandtrein Gent-Sint-Pieters
 ```
-#### Find connections between two stations
+## Connections
+Find connections between two stations
+
+
 ```bash
 commandtrein <station1> to <name2>
 ```
@@ -22,8 +26,8 @@ commandtrein Gent-Sint-Pieters to Zingem
 
 this command will display the avaible connections, including departure and arrival times, duration, and platform information.
 
-
-#### List all SNCB stations
+## Search
+List all SNCB stations
 ```bash
 commandtrein search
 ```
