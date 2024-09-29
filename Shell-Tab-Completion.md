@@ -2,7 +2,7 @@ Tab completion is currently only implemented for bash.
 
 # Bash
   
-To get tab completion for bash, download the file located here in `completions/bash_completion.sh`, and source it in your .bashrc:
+To get tab completion for bash, download the file located here in [completions/bash_completion.sh](https://github.com/Kaya-Sem/commandtrein/blob/main/completions/bash_completion.sh), and source it in your .bashrc:
 ```sh
 source /PATH/TO/bash_completion.sh
 ```
