@@ -31,5 +31,18 @@ List all SNCB stations
 ```bash
 commandtrein search
 ```
-
 To filter results, you will have to use tools like grep. Filtering is planned in upcoming releases
+
+## Shortcut
+List all shortcuts
+```bash
+commandtrein shortcut list
+```
+
+Add a new shortcut
+```bash
+commandtrein shortcut add <name> <station1> <station2>
+``` 
+
+
+
