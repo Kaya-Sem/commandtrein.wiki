@@ -24,7 +24,11 @@ commandtrein <station1> <station2>
 commandtrein Gent-Sint-Pieters Zingem
 ```
 
-this command will display the available connections, including departure and arrival times, duration, and platform information.
+this command will display the available connections, including departure and arrival times, duration, and platform information. You can use the `-t --time` flag and an hour formatted as `hhmm` to specify departure hour:
+
+```bash
+commandtrein Zingem Ronse -t 1600
+``` 
 
 ## Search
 List all SNCB stations
@@ -44,5 +48,10 @@ Add a new shortcut
 commandtrein shortcut add <name> <station1> <station2>
 ``` 
 
+To use a shortcut, you can just call the program with the shortcut name, time flag supported.
 
+```bash
+commandtrein shortcut add work zingem ronse
+commandtrein work -t 0800
+```
 
