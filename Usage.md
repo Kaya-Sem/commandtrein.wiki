@@ -37,6 +37,13 @@ commandtrein search
 ```
 To filter results, you will have to use tools like grep. Filtering is planned in upcoming releases
 
+## issues
+List all SNCB disturbances
+
+```bash
+commandtrein issues
+``` 
+
 ## Shortcut
 List all shortcuts
 ```bash
